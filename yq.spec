@@ -9,7 +9,7 @@
 ## END: Set by rpmautospec
 
 Name:           yq
-Version:        4.54.3
+Version:        4.55.1
 Release:        %autorelease
 Summary:        Portable command-line YAML, JSON, XML, CSV, TOML and properties processor
 
@@ -83,20 +83,20 @@ go test -mod=mod -o %{name} .
 %{zsh_completions_dir}/_%{name}
 
 %changelog
+* Sun Dec 13 2026 - Danie de Jager <danie.dejager@gmail.com> - 4.55.1-1
 * Mon Nov 09 2026 - Danie de Jager <danie.dejager@gmail.com> - 4.54.3-1
 * Thu Aug 20 2026 - Danie de Jager <danie.dejager@gmail.com> - 4.53.6-1
 * Wed Aug 19 2026 - Danie de Jager <danie.dejager@gmail.com> - 4.53.4-1
 * Tue Aug 04 2026 - Danie de Jager <danie.dejager@gmail.com> - 4.53.3-2
-* Mon Jun 8 2026 - Danie de Jager <danie.dejager@gmail.com> - 4.53.3-1
+* Mon Jun 08 2026 - Danie de Jager <danie.dejager@gmail.com> - 4.53.3-1
 * Fri Apr 17 2026 - Danie de Jager <danie.dejager@gmail.com> - 4.53.2-1
 * Thu Mar 2026 Danie de Jager <danie.dejager@gmail.com> - 4.52.5-1
 - Fix: reset TOML decoder state between files (#2634) thanks @terminalchai
 - Fix: preserve original filename when using --front-matter (#2613) thanks @cobyfrombrooklyn-bot
 - Fix typo in filename (#2611) thanks @alexandear
 - Bumped dependencies
-* Sat Mar 7 2026 Danie de Jager <danie.dejager@gmail.com> - 4.52.4-1
+* Sat Mar 07 2026 Danie de Jager <danie.dejager@gmail.com> - 4.52.4-1
 * Tue Jan 13 2026 Danie de Jager <danie.dejager@gmail.com> - 4.50.1-1
 * Sun Sep 14 2025 Danie de Jager <danie.dejager@gmail.com> - 4.47.2-1
 - Initial AL2023 build without go-vendor-tools
 - Split fish and zsh completions into subpackages
-
